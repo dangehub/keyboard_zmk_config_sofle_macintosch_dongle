@@ -7,7 +7,7 @@
 **and then check the Github Actions section.**  
 **Your new firmware file should be available for download.**  
 **5. Unzip the firmware.zip file. You should see one files: `st7789_display-sofle_dongle-zmk.uf2`.**  
-**6. Flash the dongle with your new firmware if you just need to change the keymap.**  
+**6. Flash the left keyboard with your new firmware if you just need to change the keymap.**  
 
 ```Option2```  
 **0. Register a github account if you don't have one.**  
